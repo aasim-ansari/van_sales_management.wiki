@@ -43,5 +43,11 @@ II. Routes
 * Stock Verified (To be computed when register is closed)
 * Payment Collection Verified (To be computed when register is closed)
 
+**4. Dashboard**
+
+All open register should be visible
+* Total Sales
+* Cash Received
+* Truck Inventory
 
 
