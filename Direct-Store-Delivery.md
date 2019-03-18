@@ -25,23 +25,26 @@ II. Routes
 * Truck
 
 
-**3. Daily Register**
+**3. Register**
 
 * Reference
 * Opening Date
 * Closing Date
 * Responsible
-* State (In Progress, Closed)
+* State (Opening Control, In Progress, Closed)
 * Route
 * Salesman
 * Outgoing Transfer- For Sales (One2many to stock.picking)
 * Incoming Transfer (One2many to stock.picking)
 * Incoming Transfer- Return (One2many to stock.picking)
 * End of Day Transfer (One2many to stock.picking)
-* Customer Invoices
+* Sales Orders
 * Customer Payments
-* Stock Verified (To be computed when register is closed)
-* Payment Collection Verified (To be computed when register is closed)
+* Van Inventory (One2many)
+* Order Total
+* Payment Total
+* Stock Verified (To be computed when the register is closed)
+* Payment Collection Verified (To be computed when the register is closed)
 
 **4. Dashboard**
 
@@ -49,5 +52,9 @@ All open register should be visible
 * Total Sales
 * Cash Received
 * Truck Inventory
+
+
+**5. Master Data**
+I. Product
 
 
